@@ -1,0 +1,107 @@
+{
+  "ornek": true,
+  "kaynak": "",
+  "duyurular": [
+    {
+      "id": "d1",
+      "baslik": "Haftalık dersler başlıyor",
+      "metin": "Bu hafta itibarıyla vakıf merkezinde haftalık ders programı başlıyor. Tüm hemşehrilerimiz davetlidir.",
+      "tarih": "2026-12-14",
+      "onemli": true,
+      "etiket": "Duyuru"
+    },
+    {
+      "id": "d2",
+      "baslik": "Cuma sohbeti canlı yayında",
+      "metin": "Cuma akşamı yapılacak sohbet vakfın canlı yayın sayfasından da izlenebilecek.",
+      "tarih": "2026-12-12",
+      "etiket": "Yayın"
+    },
+    {
+      "id": "d3",
+      "baslik": "Kütüphane yeni kitaplarla genişledi",
+      "metin": "Vakıf kütüphanesine yeni eserler eklendi. Ödünç alma için vakıf ofisine başvurabilirsiniz.",
+      "tarih": "2026-12-05"
+    }
+  ],
+  "program": [
+    {
+      "gun": "Pazartesi",
+      "saat": "20:00",
+      "baslik": "Risale-i Nur Dersi",
+      "hoca": "Ders sorumlusu",
+      "yer": "Vakıf Merkezi"
+    },
+    {
+      "gun": "Çarşamba",
+      "saat": "19:30",
+      "baslik": "Kur’an Tefekkürü",
+      "yer": "Vakıf Merkezi"
+    },
+    {
+      "gun": "Cuma",
+      "saat": "20:30",
+      "baslik": "Cuma Sohbeti",
+      "yer": "Vakıf Merkezi · Canlı yayın"
+    },
+    {
+      "gun": "Pazar",
+      "saat": "10:00",
+      "baslik": "Gençlik Buluşması",
+      "yer": "Vakıf Merkezi"
+    }
+  ],
+  "etkinlikler": [
+    {
+      "id": "e1",
+      "baslik": "Aile ve gençlik buluşması",
+      "tarih": "2026-12-20T14:00:00+03:00",
+      "yer": "Vakıf Merkezi",
+      "aciklama": "Çay ikramı ile sohbet ve tanışma programı.",
+      "sure": 120
+    },
+    {
+      "id": "e2",
+      "baslik": "Hatim duası programı",
+      "tarih": "2026-12-27T20:00:00+03:00",
+      "yer": "Vakıf Merkezi"
+    },
+    {
+      "id": "e0",
+      "baslik": "Yıl sonu istişare toplantısı",
+      "tarih": "2026-12-10T19:00:00+03:00",
+      "yer": "Vakıf Merkezi"
+    }
+  ],
+  "arsiv": [
+    {
+      "baslik": "Cuma Sohbeti: Sabır ve şükür",
+      "tarih": "2026-12-11",
+      "kategori": "Sohbet",
+      "hoca": "Ders sorumlusu",
+      "sure": "42 dk",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "baslik": "Risale-i Nur Dersi – 1. bölüm",
+      "tarih": "2026-12-07",
+      "kategori": "Ders",
+      "sure": "55 dk",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "baslik": "Kur’an Tefekkürü – Fâtiha",
+      "tarih": "2026-12-02",
+      "kategori": "Tefekkür",
+      "url": "https://www.youtube.com/"
+    }
+  ],
+  "hatimler": [
+    {
+      "baslik": "Cuma hatmi",
+      "tarih": "2026-12-18",
+      "niyet": "Ümmet-i Muhammed için",
+      "aciklama": "Hatim sekmesinden bir cüz alın."
+    }
+  ]
+}
