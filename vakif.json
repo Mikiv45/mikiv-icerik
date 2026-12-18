@@ -28,10 +28,11 @@
   "program": [
     {
       "gun": "Pazartesi",
-      "saat": "20:00",
+      "saat": "20:30",
       "baslik": "Risale-i Nur Dersi",
-      "hoca": "Ders sorumlusu",
-      "yer": "Vakıf Merkezi"
+      "hoca": "Rıza AKÇALI",
+      "yer": "Vakıf Merkezi",
+      "aciklama": "Tüm Ağabey ve Kardeşlerimizi Bekleriz."
     },
     {
       "gun": "Çarşamba",
